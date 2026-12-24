@@ -121,7 +121,7 @@ COVER={'tlv-prince':RB+'tel-aviv/the-prince','bkk-yao':RB+'bangkok/yao-rooftop-b
  'nyc-harriet':RB+'new-york/harriets-rooftop','nyc-soltogether':RB+'new-york/harriets-rooftop','nyc-lyra':RB+'new-york/magic-hour-rooftop-bar-and-lounge','nyc-somewhere':RB+'new-york/somewhere-nowhere-nyc','nyc-mercer':RB+'new-york/the-crown-nyc','nyc-sandbar':RB+'new-york/sandbar-rooftop',
  'bkk-tulum':RB+'bangkok/tulum-skybar','dxb-skyline':RB+'dubai/the-penthouse','dxb-penthouse':RB+'dubai/the-penthouse','dxb-monkey':RB+'dubai/monkey-bar-dubai','dxb-monkey-nye':RB+'dubai/monkey-bar-dubai',
  'mia-rosa':RB+'miami/rosa-sky-rooftop','mia-ladies':RB+'miami/rosa-sky-rooftop','mia-astra':RB+'miami/astra','ist-360':RB+'istanbul/360','ber-nye':RB+'berlin/house-of-weekend','ber-move':RB+'berlin/house-of-weekend',
- 'bcn-alaire':RB+'barcelona/alaire-rooftop-bar','bcn-disco':RB+'barcelona/la-terrazza-at-hotel-negresco-princess','sin-skybar':RB+'singapore/ce-la-vi-at-marina-bay-sands','sin-liquid':RB+'singapore/ce-la-vi-at-marina-bay-sands','lax-wet':RB+'los-angeles/wet-deck-at-w-hotel'}
+ 'bcn-alaire':RB+'barcelona/alaire-rooftop-bar','bcn-disco':RB+'barcelona/la-terrazza-at-hotel-negresco-princess','dxb-mercury':RB+'dubai/mercury-lounge','dxb-mercury-nye':RB+'dubai/mercury-lounge','sin-skybar':RB+'singapore/ce-la-vi-at-marina-bay-sands','sin-liquid':RB+'singapore/ce-la-vi-at-marina-bay-sands','lax-wet':RB+'los-angeles/wet-deck-at-w-hotel'}
 SHARED={BN,BP,NP,DN,TA,LN,BNYE,PJ,G+'rooftop-news/party-rooftops-in-dubai',G+'rooftop-news/party-rooftops-in-berlin'}
 # Links whose picture is a flyer for one past night, which would mislead here.
 FLYER={'mia-clevel'}

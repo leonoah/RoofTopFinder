@@ -3,7 +3,9 @@ import { useEffect, useState } from "react";
 import type { Party } from "@/lib/types";
 
 export const artOf = (p: Party) => `/art/${p.kind === "live" ? p.art : p.id}.webp`;
-export const photoOf = (p: Party) => p.image ?? (p.cover ? `/api/cover/${p.id}` : null);
+/** The version changes with the source page, so an updated catalogue never shows a picture the browser kept from before. */
+const version = (s: string) => { let h = 5381; for (const c of s) h = (h * 33 + c.charCodeAt(0)) >>> 0; return h.toString(36); };
+export const photoOf = (p: Party) => p.image ?? (p.cover ? `/api/cover/${p.id}?v=${version(p.cover)}` : null);
 
 /** The picture from the party's own page. Falls back to our illustration when there is none, or it is only a small logo. */
 export default function Cover({ p, eager }: { p: Party; eager?: boolean }) {
