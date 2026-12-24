@@ -12,12 +12,13 @@ Next.js 16 (App Router), React 19, TypeScript, CSS רגיל. אין מסד נת�
 | `lib/search.ts` | התאמת מסיבות לתאריך: אירוע, יום בשבוע, עונה, תאריך סיום |
 | `lib/cities.ts` | שמות ערים וכינויים בעברית ובאנגלית |
 | `lib/live.ts` | החיבור ל-Ticketmaster, בצד השרת בלבד |
-| `components/` | דף הבית, קו הרקיע, המעלית, התוצאות והכרטיס |
+| `app/api/cover/[id]` | מוצא את תמונת התצוגה המקדימה בעמוד המסיבה ומפנה אליה. ניגש רק לעמודים שבקטלוג, ושומר את הכתובת ליממה |
+| `components/` | דף הבית, המעלית, התוצאות, הכרטיס והמפה |
 | `scripts/build_data.py` | מקור הקטלוג |
-| `scripts/art/` | ציור הפוסטרים וקו הרקיע |
+| `scripts/art/` | ציור האיורים |
 
 ## מודל המידע (Party)
-`id, city, title, venue, area, floor, kind, date, days, months, until, start, end, price, genre, note, url, source, art, checked`
+`id, city, title, venue, area, floor, kind, date, days, months, until, start, end, price, genre, note, url, source, art, cover, lat, lon, approx, checked`
 
 - `kind=event`: תאריך אחד. `weekly`: ימים קבועים, אפשר עם עונה. `venue`: מקום בלי לוח מאומת.
 - אירוע בתאריך מסוים מחליף את הליין הקבוע באותו מקום.

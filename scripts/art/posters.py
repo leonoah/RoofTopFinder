@@ -210,9 +210,3 @@ if __name__=='__main__':
     jobs+=[(f'live-{i}','',s,c) for i,(s,c) in enumerate([('dj','coral'),('disco','violet'),('sunset','rose'),('laser','petrol'),('terrace','gold'),('jungle','jungle')])]
     for j in jobs:
         if not only or j[0] in only: draw(*j,f'{root}/public/art/{j[0]}.webp')
-    # hero skyline paths
-    d={}
-    for k,(w,sh) in LM.items():
-        d[k]={'w':w,'h':round(max(y for q in sh for _,y in q)),'d':' '.join('M'+'L'.join(f'{x:.1f} {-y:.1f}' for x,y in q)+'Z' for q in sh)}
-        tx,ty=max((q for s in sh for q in s),key=lambda q:q[1]); d[k]['tip']=[round(tx,1),round(-ty,1)]
-    json.dump(d,open(f'{root}/data/landmarks.json','w'))

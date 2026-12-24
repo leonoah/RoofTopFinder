@@ -19,6 +19,10 @@
   "url": "https://airdrop.co.il/silvester-rooftop",
   "source": "https://airdrop.co.il/silvester-rooftop",
   "art": "fireworks/coral",
+  "cover": "https://airdrop.co.il/silvester-rooftop",
+  "lat": 32.07046,
+  "lon": 34.78685,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -26,7 +30,7 @@
   "city": "tel-aviv",
   "title": "Haiku Skybar",
   "venue": "Haiku Skybar",
-  "area": "מרכז העיר",
+  "area": "בן יהודה 1",
   "floor": 18,
   "kind": "venue",
   "date": null,
@@ -38,9 +42,13 @@
   "price": null,
   "genre": "לאונג׳",
   "note": "סקיי-בר בהשראה יפנית עם נוף פנורמי וקהל גדול.",
-  "url": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv",
-  "source": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv",
+  "url": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/haiku-skybar",
+  "source": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/haiku-skybar",
   "art": "terrace/rose",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/haiku-skybar",
+  "lat": 32.07373,
+  "lon": 34.7665,
+  "approx": true,
   "checked": "2026-12-24"
  },
  {
@@ -63,6 +71,10 @@
   "url": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/mondo-2000",
   "source": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/mondo-2000",
   "art": "disco/petrol",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/mondo-2000",
+  "lat": 32.05971,
+  "lon": 34.77257,
+  "approx": true,
   "checked": "2026-12-24"
  },
  {
@@ -85,6 +97,10 @@
   "url": "https://www.timeout.com/israel/bars/poli-house-hotel-bar",
   "source": "https://www.timeout.com/israel/bars/poli-house-hotel-bar",
   "art": "pool/blue",
+  "cover": "https://www.timeout.com/israel/bars/poli-house-hotel-bar",
+  "lat": 32.06923,
+  "lon": 34.77036,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -92,7 +108,7 @@
   "city": "tel-aviv",
   "title": "Paseo Rooftop",
   "venue": "Paseo",
-  "area": "תל אביב",
+  "area": "הטיילת 6, ראשון לציון",
   "floor": null,
   "kind": "venue",
   "date": null,
@@ -104,9 +120,13 @@
   "price": null,
   "genre": "הופעות, DJ",
   "note": "משקאות בשקיעה וערבים עם הופעות ודיג׳יים.",
-  "url": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv",
-  "source": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv",
+  "url": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/paseo-rooftop",
+  "source": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/paseo-rooftop",
   "art": "sunset/coral",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/paseo-rooftop",
+  "lat": 31.99874,
+  "lon": 34.73295,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -129,6 +149,10 @@
   "url": "https://www.timeout.com/israel/nightlife/best-rooftop-bars-in-tel-aviv-and-jerusalem",
   "source": "https://www.timeout.com/israel/nightlife/best-rooftop-bars-in-tel-aviv-and-jerusalem",
   "art": "leaves/jungle",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-tel-aviv/the-prince",
+  "lat": 32.0673,
+  "lon": 34.7701,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -151,6 +175,10 @@
   "url": "https://www.timeout.com/bangkok/things-to-do/celebrate-six-years-of-rooftop-parties-on-the-46th-floor-of-t-one",
   "source": "https://www.timeout.com/bangkok/things-to-do/celebrate-six-years-of-rooftop-parties-on-the-46th-floor-of-t-one",
   "art": "jungle/jungle",
+  "cover": "https://www.timeout.com/bangkok/things-to-do/celebrate-six-years-of-rooftop-parties-on-the-46th-floor-of-t-one",
+  "lat": 13.72223,
+  "lon": 100.58053,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -173,6 +201,10 @@
   "url": "https://megatix.in.th/events/land-of-dreams-countdown-party-2027-abar-rooftop",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "fireworks/violet",
+  "cover": "https://megatix.in.th/events/land-of-dreams-countdown-party-2027-abar-rooftop",
+  "lat": 13.73026,
+  "lon": 100.56571,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -195,6 +227,10 @@
   "url": "https://pastelbangkok.com",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "fireworks/gold",
+  "cover": "https://pastelbangkok.com",
+  "lat": 13.74265,
+  "lon": 100.55685,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -202,7 +238,7 @@
   "city": "bangkok",
   "title": "Runway to Midnight",
   "venue": "YAO Rooftop Bar",
-  "area": "בנגקוק",
+  "area": "Marriott The Surawongse",
   "floor": null,
   "kind": "event",
   "date": "2026-12-31",
@@ -217,6 +253,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "laser/rose",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-bangkok/yao-rooftop-bar",
+  "lat": 13.72769,
+  "lon": 100.52217,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -239,6 +279,10 @@
   "url": "https://megatix.in.th/events/2026-new-years-eve-at-alfresco64",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "fireworks/petrol",
+  "cover": "https://megatix.in.th/events/2026-new-years-eve-at-alfresco64",
+  "lat": 13.72129,
+  "lon": 100.51687,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -261,6 +305,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "disco/coral",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-bangkok/sato-san-rooftop-bar",
+  "lat": 13.74145,
+  "lon": 100.54113,
+  "approx": true,
   "checked": "2026-12-24"
  },
  {
@@ -283,6 +331,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "source": "https://www.therooftopguide.com/rooftop-news/rooftop-bar-bangkok-new-years-eve.html",
   "art": "fireworks/blue",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-bangkok/seen-restaurant-and-bar",
+  "lat": 13.70502,
+  "lon": 100.49137,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -313,6 +365,10 @@
   "url": "https://aboveeleven.com/bangkok",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "leaves/petrol",
+  "cover": "https://aboveeleven.com/bangkok",
+  "lat": 13.74562,
+  "lon": 100.5566,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -343,6 +399,10 @@
   "url": "https://tulum.asia",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "sunset/gold",
+  "cover": "https://tulum.asia",
+  "lat": 13.74015,
+  "lon": 100.58956,
+  "approx": true,
   "checked": "2026-12-24"
  },
  {
@@ -373,6 +433,10 @@
   "url": "https://pastelbangkok.com",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "dj/rose",
+  "cover": "https://pastelbangkok.com",
+  "lat": 13.74265,
+  "lon": 100.55685,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -395,6 +459,10 @@
   "url": "https://www.timeout.com/bangkok/bars/tichuca",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "jungle/violet",
+  "cover": "https://www.timeout.com/bangkok/bars/tichuca",
+  "lat": 13.72223,
+  "lon": 100.58053,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -417,6 +485,10 @@
   "url": "https://aetherbkk.com",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "laser/petrol",
+  "cover": "https://aetherbkk.com",
+  "lat": 13.72832,
+  "lon": 100.53781,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -439,6 +511,10 @@
   "url": "https://sin.seenrooftopbangkok.com",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "disco/rose",
+  "cover": "https://sin.seenrooftopbangkok.com",
+  "lat": 13.70502,
+  "lon": 100.49137,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -461,6 +537,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-bangkok",
   "art": "terrace/jungle",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-bangkok/bar-yard",
+  "lat": 13.73766,
+  "lon": 100.54352,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -483,6 +563,10 @@
   "url": "https://app.discotech.me/events/38195802-new-years-eve-2027-at-230-fifth-rooftop",
   "source": "https://app.discotech.me/events/38195802-new-years-eve-2027-at-230-fifth-rooftop",
   "art": "fireworks/petrol",
+  "cover": "https://app.discotech.me/events/38195802-new-years-eve-2027-at-230-fifth-rooftop",
+  "lat": 40.74394,
+  "lon": -73.98813,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -505,6 +589,10 @@
   "url": "https://www.empirehotelnyc.com/calendar-of-events/new-years-eve-empire-rooftop",
   "source": "https://www.empirehotelnyc.com/calendar-of-events/new-years-eve-empire-rooftop",
   "art": "fireworks/gold",
+  "cover": "https://www.empirehotelnyc.com/calendar-of-events/new-years-eve-empire-rooftop",
+  "lat": 40.77134,
+  "lon": -73.9826,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -512,21 +600,25 @@
   "city": "new-york",
   "title": "NYE 2027 @ Unlisted Rooftop",
   "venue": "Unlisted Rooftop",
-  "area": "New York",
+  "area": "225 Bowery",
   "floor": null,
   "kind": "event",
   "date": "2026-12-31",
   "days": null,
   "months": null,
   "until": null,
-  "start": null,
-  "end": null,
+  "start": "21:00",
+  "end": "02:00",
   "price": null,
   "genre": "מסיבה",
-  "note": "ספירה לאחור מול קו הרקיע. השעות מופיעות בעמוד הכרטיסים.",
+  "note": "ספירה לאחור מול קו הרקיע. הכניסה מ-225 Bowery.",
   "url": "https://feverup.com/m/842790",
   "source": "https://feverup.com/m/842790",
   "art": "fireworks/rose",
+  "cover": "https://feverup.com/m/842790",
+  "lat": 40.72191,
+  "lon": -73.99292,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -534,7 +626,7 @@
   "city": "new-york",
   "title": "Ring in 2027 at Sandbar",
   "venue": "Sandbar Rooftop",
-  "area": "New York",
+  "area": "152 W 26th St",
   "floor": null,
   "kind": "event",
   "date": "2026-12-31",
@@ -549,6 +641,10 @@
   "url": "https://www.exploretock.com/sandbarrooftop/event/584886/ring-in-2027-at-sandbar-rooftops-new-years-eve-party-heated-nyc-rooftop",
   "source": "https://www.exploretock.com/sandbarrooftop/event/584886/ring-in-2027-at-sandbar-rooftops-new-years-eve-party-heated-nyc-rooftop",
   "art": "disco/blue",
+  "cover": "https://www.exploretock.com/sandbarrooftop/event/584886/ring-in-2027-at-sandbar-rooftops-new-years-eve-party-heated-nyc-rooftop",
+  "lat": 40.74563,
+  "lon": -73.99375,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -573,6 +669,10 @@
   "url": "https://app.discotech.me/events/38277991-soluna-day-party-at-230-fifth-rooftop",
   "source": "https://app.discotech.me/events/38277991-soluna-day-party-at-230-fifth-rooftop",
   "art": "sunset/coral",
+  "cover": "https://app.discotech.me/events/38277991-soluna-day-party-at-230-fifth-rooftop",
+  "lat": 40.74394,
+  "lon": -73.98813,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -597,6 +697,10 @@
   "url": "https://app.discotech.me/events/38276054",
   "source": "https://app.discotech.me/events/38276054",
   "art": "dj/petrol",
+  "cover": "https://app.discotech.me/events/38276054",
+  "lat": 40.74394,
+  "lon": -73.98813,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -623,6 +727,10 @@
   "url": "https://www.publichotels.com/newyork/eat-and-drink/the-roof",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "laser/violet",
+  "cover": "https://www.publichotels.com/newyork/eat-and-drink/the-roof",
+  "lat": 40.72307,
+  "lon": -73.99201,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -647,6 +755,10 @@
   "url": "https://www.1hotels.com/brooklyn-bridge/taste/harriets-rooftop",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "terrace/coral",
+  "cover": "https://www.1hotels.com/brooklyn-bridge/taste/harriets-rooftop",
+  "lat": 40.70226,
+  "lon": -73.99555,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -678,6 +790,10 @@
   "url": "https://www.1hotels.com/brooklyn-bridge/taste/harriets-rooftop",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "sunset/rose",
+  "cover": "https://www.1hotels.com/brooklyn-bridge/taste/harriets-rooftop",
+  "lat": 40.70226,
+  "lon": -73.99555,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -707,6 +823,10 @@
   "url": "https://moxytimessquare.com/dining/magic-hour-rooftop-bar-lounge/",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "laser/coral",
+  "cover": "https://moxytimessquare.com/dining/magic-hour-rooftop-bar-lounge/",
+  "lat": 40.75223,
+  "lon": -73.98926,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -738,6 +858,10 @@
   "url": "https://artrooftops.com/location/williamsburg/",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "pool/coral",
+  "cover": "https://artrooftops.com/location/williamsburg/",
+  "lat": 40.72162,
+  "lon": -73.95883,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -766,6 +890,10 @@
   "url": "https://thecrownnyc.com",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "sunset/violet",
+  "cover": "https://thecrownnyc.com",
+  "lat": 40.71595,
+  "lon": -73.99674,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -792,6 +920,10 @@
   "url": "https://dice.fm/venue/elsewhere---rooftop-a2bq",
   "source": "https://dice.fm/venue/elsewhere---rooftop-a2bq",
   "art": "disco/violet",
+  "cover": "https://dice.fm/venue/elsewhere---rooftop-a2bq",
+  "lat": 40.70948,
+  "lon": -73.92324,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -814,6 +946,10 @@
   "url": "https://linktr.ee/swnwnyc",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "leaves/rose",
+  "cover": "https://linktr.ee/swnwnyc",
+  "lat": 40.74431,
+  "lon": -73.99274,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -836,6 +972,10 @@
   "url": "https://jimmysoho.com",
   "source": "https://www.therooftopguide.com/new-york/party-rooftops-in-nyc",
   "art": "pool/violet",
+  "cover": "https://jimmysoho.com",
+  "lat": 40.72244,
+  "lon": -74.00482,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -858,6 +998,10 @@
   "url": "https://ra.co/events/2572913",
   "source": "https://ra.co/events/2572913",
   "art": "fireworks/coral",
+  "cover": "https://ra.co/events/2572913",
+  "lat": 51.50987,
+  "lon": -0.22478,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -880,6 +1024,10 @@
   "url": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi/new-years-eve-2027-the-midnight-experience",
   "source": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi/new-years-eve-2027-the-midnight-experience",
   "art": "laser/violet",
+  "cover": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi/new-years-eve-2027-the-midnight-experience",
+  "lat": 51.5164,
+  "lon": -0.17489,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -902,6 +1050,10 @@
   "url": "https://www.designmynight.com/london/whats-on/food-drink/new-years-eve-at-the-lookout-2026",
   "source": "https://www.designmynight.com/london/whats-on/food-drink/new-years-eve-at-the-lookout-2026",
   "art": "fireworks/blue",
+  "cover": "https://www.designmynight.com/london/whats-on/food-drink/new-years-eve-at-the-lookout-2026",
+  "lat": 51.51381,
+  "lon": -0.08357,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -924,6 +1076,10 @@
   "url": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop/bottomless-new-years-eve-2027-including-drinks-champagne-food-djs-and-views",
   "source": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop/bottomless-new-years-eve-2027-including-drinks-champagne-food-djs-and-views",
   "art": "disco/coral",
+  "cover": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop/bottomless-new-years-eve-2027-including-drinks-champagne-food-djs-and-views",
+  "lat": 51.50611,
+  "lon": -0.08695,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -946,6 +1102,10 @@
   "url": "https://www.designmynight.com/london/bars/leicester-square/1-leicester-square-rooftop/new-years-eve-at-1-leicester-square-rooftop-canaps-countdown-fireworks-with-a-view",
   "source": "https://www.designmynight.com/london/bars/leicester-square/1-leicester-square-rooftop/new-years-eve-at-1-leicester-square-rooftop-canaps-countdown-fireworks-with-a-view",
   "art": "fireworks/rose",
+  "cover": "https://www.designmynight.com/london/bars/leicester-square/1-leicester-square-rooftop/new-years-eve-at-1-leicester-square-rooftop-canaps-countdown-fireworks-with-a-view",
+  "lat": 51.51081,
+  "lon": -0.13092,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -968,6 +1128,10 @@
   "url": "https://www.designmynight.com/london/bars/city-of-london/jin-bo-law/new-years-eve-at-jin-bo-law-2026",
   "source": "https://www.designmynight.com/london/bars/city-of-london/jin-bo-law/new-years-eve-at-jin-bo-law-2026",
   "art": "dj/gold",
+  "cover": "https://www.designmynight.com/london/bars/city-of-london/jin-bo-law/new-years-eve-at-jin-bo-law-2026",
+  "lat": 51.51419,
+  "lon": -0.07595,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -990,6 +1154,10 @@
   "url": "https://www.designmynight.com/london/restaurants/city-of-london/14-stories/new-years-eve-at-14-stories-2",
   "source": "https://www.designmynight.com/london/restaurants/city-of-london/14-stories/new-years-eve-at-14-stories-2",
   "art": "terrace/petrol",
+  "cover": "https://www.designmynight.com/london/restaurants/city-of-london/14-stories/new-years-eve-at-14-stories-2",
+  "lat": 51.51226,
+  "lon": -0.08082,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1012,6 +1180,10 @@
   "url": "https://www.designmynight.com/london/bars/city-of-london/coq-dargent/new-years-eve-the-final-rooftop-party",
   "source": "https://www.designmynight.com/london/bars/city-of-london/coq-dargent/new-years-eve-the-final-rooftop-party",
   "art": "sunset/gold",
+  "cover": "https://www.designmynight.com/london/bars/city-of-london/coq-dargent/new-years-eve-the-final-rooftop-party",
+  "lat": 51.51335,
+  "lon": -0.09085,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1034,6 +1206,10 @@
   "url": "https://www.designmynight.com/london/bars/aldgate/florattica/new-years-eve-2026-at-florattica-rooftop-london",
   "source": "https://www.designmynight.com/london/bars/aldgate/florattica/new-years-eve-2026-at-florattica-rooftop-london",
   "art": "leaves/coral",
+  "cover": "https://www.designmynight.com/london/bars/aldgate/florattica/new-years-eve-2026-at-florattica-rooftop-london",
+  "lat": 51.51293,
+  "lon": -0.07529,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1056,6 +1232,10 @@
   "url": "https://www.designmynight.com/london/bars/south-london/12th-knot/new-years-eve-at-12th-knot",
   "source": "https://www.designmynight.com/london/bars/south-london/12th-knot/new-years-eve-at-12th-knot",
   "art": "disco/gold",
+  "cover": "https://www.designmynight.com/london/bars/south-london/12th-knot/new-years-eve-at-12th-knot",
+  "lat": 51.50797,
+  "lon": -0.10684,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1081,6 +1261,10 @@
   "url": "https://www.designmynight.com/london/bars/aldgate/florattica",
   "source": "https://www.designmynight.com/london/bars/aldgate/florattica",
   "art": "leaves/jungle",
+  "cover": "https://www.designmynight.com/london/bars/aldgate/florattica",
+  "lat": 51.51293,
+  "lon": -0.07529,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1103,6 +1287,10 @@
   "url": "https://www.designmynight.com/london/bars/st-pauls/madison-restaurant-bar-and-cafe",
   "source": "https://www.designmynight.com/london/bars/st-pauls/madison-restaurant-bar-and-cafe",
   "art": "dj/blue",
+  "cover": "https://www.designmynight.com/london/bars/st-pauls/madison-restaurant-bar-and-cafe",
+  "lat": 51.51386,
+  "lon": -0.09505,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1125,6 +1313,10 @@
   "url": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi",
   "source": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi",
   "art": "laser/rose",
+  "cover": "https://www.designmynight.com/london/restaurants/paddington/ce-la-vi",
+  "lat": 51.5164,
+  "lon": -0.17489,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1147,6 +1339,10 @@
   "url": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop",
   "source": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop",
   "art": "terrace/violet",
+  "cover": "https://www.designmynight.com/london/bars/london-bridge/london-bridge-rooftop",
+  "lat": 51.50611,
+  "lon": -0.08695,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1169,6 +1365,10 @@
   "url": "https://www.thepenthouse.co/dubai/events/the-show-new-years-eve-at-the-penthouse-31122026",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "fireworks/violet",
+  "cover": "https://www.thepenthouse.co/dubai/events/the-show-new-years-eve-at-the-penthouse-31122026",
+  "lat": 25.10411,
+  "lon": 55.14847,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1191,6 +1391,10 @@
   "url": "https://www.monkeybardubai.com/",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "jungle/jungle",
+  "cover": "https://www.monkeybardubai.com/",
+  "lat": 25.21948,
+  "lon": 55.28398,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1213,6 +1417,10 @@
   "url": "https://www.mercurydubai.com/",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "fireworks/blue",
+  "cover": "https://www.mercurydubai.com/",
+  "lat": 25.20217,
+  "lon": 55.23969,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1235,6 +1443,10 @@
   "url": "https://auraskypool.com/experience/new-years-eve-2027/",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "pool/petrol",
+  "cover": "https://auraskypool.com/experience/new-years-eve-2027/",
+  "lat": 25.11387,
+  "lon": 55.13997,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1257,6 +1469,10 @@
   "url": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "sunset/rose",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-dubai/sobe",
+  "lat": 25.10747,
+  "lon": 55.11127,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1279,6 +1495,10 @@
   "url": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "source": "https://www.therooftopguide.com/dubai/rooftop-new-years-eve-dubai",
   "art": "leaves/gold",
+  "cover": null,
+  "lat": 25.1066,
+  "lon": 55.14565,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1303,6 +1523,10 @@
   "url": "https://ma.to/event/shes-with-us-ce-la-vi-dubai-18-july-2026",
   "source": "https://ma.to/event/shes-with-us-ce-la-vi-dubai-18-july-2026",
   "art": "laser/coral",
+  "cover": "https://ma.to/event/shes-with-us-ce-la-vi-dubai-18-july-2026",
+  "lat": 25.20121,
+  "lon": 55.27027,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1327,6 +1551,10 @@
   "url": "https://ra.co/events/2544525",
   "source": "https://ra.co/events/2544525",
   "art": "dj/violet",
+  "cover": "https://ra.co/events/2544525",
+  "lat": 25.10411,
+  "lon": 55.14847,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1356,6 +1584,10 @@
   "url": "https://www.clubbable.com/Dubai/The-Penthouse?Length=10",
   "source": "https://www.clubbable.com/Dubai/The-Penthouse?Length=10",
   "art": "laser/petrol",
+  "cover": "https://www.clubbable.com/Dubai/The-Penthouse?Length=10",
+  "lat": 25.10411,
+  "lon": 55.14847,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1384,6 +1616,10 @@
   "url": "https://www.mercurydubai.com/",
   "source": "https://eatapp.co/mercury-lounge-four-seasons-jumeirah-2",
   "art": "terrace/blue",
+  "cover": "https://www.mercurydubai.com/",
+  "lat": 25.20217,
+  "lon": 55.23969,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1408,6 +1644,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-dubai",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-dubai",
   "art": "pool/gold",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-dubai/paros",
+  "lat": 25.08039,
+  "lon": 55.15418,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1432,6 +1672,10 @@
   "url": "https://www.monkeybardubai.com/",
   "source": "https://dubainight.com/events/2026-02-20/monkey-bar-monkey-business",
   "art": "jungle/coral",
+  "cover": "https://www.monkeybardubai.com/",
+  "lat": 25.21948,
+  "lon": 55.28398,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1456,6 +1700,10 @@
   "url": "https://www.exploretock.com/rosasky/",
   "source": "https://www.exploretock.com/rosasky/",
   "art": "disco/rose",
+  "cover": "https://www.exploretock.com/rosasky/",
+  "lat": 25.76683,
+  "lon": -80.196,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1478,6 +1726,10 @@
   "url": "https://www.exploretock.com/rosasky/",
   "source": "https://www.exploretock.com/rosasky/",
   "art": "laser/rose",
+  "cover": "https://www.exploretock.com/rosasky/",
+  "lat": 25.76683,
+  "lon": -80.196,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1500,6 +1752,10 @@
   "url": "https://ra.co/events/2376225",
   "source": "https://ra.co/events/2376225",
   "art": "sunset/violet",
+  "cover": "https://ra.co/events/2376225",
+  "lat": 25.79722,
+  "lon": -80.19873,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1522,6 +1778,10 @@
   "url": "https://www.miamiandbeaches.com/event/miami-music-week-at-mila-lounge/38638",
   "source": "https://www.miamiandbeaches.com/event/miami-music-week-at-mila-lounge/38638",
   "art": "terrace/gold",
+  "cover": "https://www.miamiandbeaches.com/event/miami-music-week-at-mila-lounge/38638",
+  "lat": 25.79014,
+  "lon": -80.13667,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1544,6 +1804,10 @@
   "url": "https://www.miamiandbeaches.com/event/kristina-sky-united-we-groove-miami/38609",
   "source": "https://www.miamiandbeaches.com/event/kristina-sky-united-we-groove-miami/38609",
   "art": "pool/coral",
+  "cover": "https://www.miamiandbeaches.com/event/kristina-sky-united-we-groove-miami/38609",
+  "lat": 25.78065,
+  "lon": -80.13104,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1566,6 +1830,10 @@
   "url": "https://www.therooftopguide.com/barcelona/rooftop-new-years-eve-barcelona",
   "source": "https://www.therooftopguide.com/barcelona/rooftop-new-years-eve-barcelona",
   "art": "fireworks/coral",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-barcelona/the-roof-at-barcelona-edition",
+  "lat": 41.38601,
+  "lon": 2.17784,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1588,6 +1856,10 @@
   "url": "https://ra.co/events/2399544",
   "source": "https://ra.co/events/2399544",
   "art": "disco/coral",
+  "cover": "https://ra.co/events/2399544",
+  "lat": 41.39056,
+  "lon": 2.17262,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1612,6 +1884,10 @@
   "url": "https://feverup.com/m/674462/en",
   "source": "https://feverup.com/m/674462/en",
   "art": "sunset/petrol",
+  "cover": "https://feverup.com/m/674462/en",
+  "lat": 41.37966,
+  "lon": 2.14253,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1646,6 +1922,10 @@
   "url": "https://www.condesdebarcelona.com",
   "source": "https://irbarcelona.org/?p=41564",
   "art": "terrace/dawn",
+  "cover": "https://www.condesdebarcelona.com",
+  "lat": 41.39348,
+  "lon": 2.16245,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1668,6 +1948,10 @@
   "url": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
   "source": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
   "art": "disco/violet",
+  "cover": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
+  "lat": 52.52308,
+  "lon": 13.41658,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1690,6 +1974,10 @@
   "url": "https://ra.co/events/2475299",
   "source": "https://ra.co/events/2475299",
   "art": "fireworks/petrol",
+  "cover": "https://ra.co/events/2475299",
+  "lat": 52.52308,
+  "lon": 13.41658,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1712,6 +2000,10 @@
   "url": "https://www.visitberlin.de/en/node/2297813",
   "source": "https://www.visitberlin.de/en/node/2297813",
   "art": "dj/petrol",
+  "cover": "https://www.visitberlin.de/en/node/2297813",
+  "lat": 52.52308,
+  "lon": 13.41658,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1734,6 +2026,10 @@
   "url": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
   "source": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
   "art": "laser/blue",
+  "cover": "https://www.visitberlin.de/en/calendar/nojs/2254949/2026/12",
+  "lat": 52.52308,
+  "lon": 13.41658,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1772,6 +2068,10 @@
   "url": "https://klunkerkranich.org",
   "source": "https://www.visitberlin.de/en/node/2261510",
   "art": "leaves/coral",
+  "cover": "https://klunkerkranich.org",
+  "lat": 52.48196,
+  "lon": 13.43277,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1800,6 +2100,10 @@
   "url": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-berlin",
   "source": "https://www.therooftopguide.com/rooftop-news/party-rooftops-in-berlin",
   "art": "sunset/dawn",
+  "cover": null,
+  "lat": 52.54947,
+  "lon": 13.41603,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1829,6 +2133,10 @@
   "url": "https://parisjetaime.com/article/meilleurs-rooftops-de-paris-a938",
   "source": "https://parisjetaime.com/article/meilleurs-rooftops-de-paris-a938",
   "art": "terrace/coral",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-paris/le-perchoir-menilmontant",
+  "lat": 48.86542,
+  "lon": 2.38197,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1851,6 +2159,10 @@
   "url": "https://www.outgoing.world/activity/eb007e31-4b9d-4c2d-9e4a-7b2cf2d5894a",
   "source": "https://www.outgoing.world/activity/eb007e31-4b9d-4c2d-9e4a-7b2cf2d5894a",
   "art": "dj/coral",
+  "cover": "https://www.outgoing.world/activity/eb007e31-4b9d-4c2d-9e4a-7b2cf2d5894a",
+  "lat": 48.88572,
+  "lon": 2.24941,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1873,6 +2185,10 @@
   "url": "https://parisjetaime.com/article/meilleurs-rooftops-de-paris-a938",
   "source": "https://parisjetaime.com/article/meilleurs-rooftops-de-paris-a938",
   "art": "laser/petrol",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-paris/too-tactac",
+  "lat": 48.82532,
+  "lon": 2.38249,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1901,6 +2217,10 @@
   "url": "https://www.parisselectbook.com/en/?p=225665",
   "source": "https://www.parisselectbook.com/en/?p=225665",
   "art": "leaves/rose",
+  "cover": "https://www.parisselectbook.com/en/?p=225665",
+  "lat": 48.86538,
+  "lon": 2.29359,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1925,6 +2245,10 @@
   "url": "https://sg.celavi.com/events/elevate",
   "source": "https://sg.celavi.com/events/elevate",
   "art": "laser/violet",
+  "cover": "https://sg.celavi.com/events/elevate",
+  "lat": 1.2837,
+  "lon": 103.86072,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1949,6 +2273,10 @@
   "url": "https://sg.celavi.com/events/groove-room",
   "source": "https://sg.celavi.com/events/groove-room",
   "art": "disco/gold",
+  "cover": "https://sg.celavi.com/events/groove-room",
+  "lat": 1.2837,
+  "lon": 103.86072,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1973,6 +2301,10 @@
   "url": "https://sg.celavi.com/events/levi-oi",
   "source": "https://sg.celavi.com/events/levi-oi",
   "art": "pool/dawn",
+  "cover": "https://sg.celavi.com/events/levi-oi",
+  "lat": 1.2837,
+  "lon": 103.86072,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -1995,6 +2327,10 @@
   "url": "https://sg.celavi.com/events/ce-la-vi-sky-bar-jason-t",
   "source": "https://sg.celavi.com/events/ce-la-vi-sky-bar-jason-t",
   "art": "sunset/blue",
+  "cover": "https://sg.celavi.com/events/ce-la-vi-sky-bar-jason-t",
+  "lat": 1.2837,
+  "lon": 103.86072,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2020,6 +2356,10 @@
   "url": "https://ra.co/events/2579719",
   "source": "https://mesprestiges.com/en/istanbul/places/360-istanbul",
   "art": "laser/coral",
+  "cover": "https://ra.co/events/2579719",
+  "lat": 41.03269,
+  "lon": 28.97685,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2042,6 +2382,10 @@
   "url": "https://www.hyattrestaurants.com/en/istanbul/restaurant/vue-rooftop-istanbul/events/dj-performance-at-vue-rooftop",
   "source": "https://www.hyattrestaurants.com/en/istanbul/restaurant/vue-rooftop-istanbul/events/dj-performance-at-vue-rooftop",
   "art": "terrace/violet",
+  "cover": "https://www.hyattrestaurants.com/en/istanbul/restaurant/vue-rooftop-istanbul/events/dj-performance-at-vue-rooftop",
+  "lat": 40.97499,
+  "lon": 28.8567,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2064,6 +2408,10 @@
   "url": "https://www.therooftopguide.com/los-angeles/rooftop-new-years-eve-los-angeles",
   "source": "https://www.therooftopguide.com/los-angeles/rooftop-new-years-eve-los-angeles",
   "art": "fireworks/rose",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-los-angeles/harriets-rooftop",
+  "lat": 34.09412,
+  "lon": -118.37563,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2086,6 +2434,10 @@
   "url": "https://www.therooftopguide.com/los-angeles/rooftop-new-years-eve-los-angeles",
   "source": "https://www.therooftopguide.com/los-angeles/rooftop-new-years-eve-los-angeles",
   "art": "disco/petrol",
+  "cover": "https://www.therooftopguide.com/rooftop-bars-in-los-angeles/white-rabbit-sky-lounge",
+  "lat": 34.09438,
+  "lon": -118.37437,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2110,6 +2462,10 @@
   "url": "https://app.discotech.me/events/37985324-golden-fridays-at-golden-hour",
   "source": "https://app.discotech.me/events/37985324-golden-fridays-at-golden-hour",
   "art": "sunset/coral",
+  "cover": "https://app.discotech.me/events/37985324-golden-fridays-at-golden-hour",
+  "lat": 34.04118,
+  "lon": -118.2674,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2134,6 +2490,10 @@
   "url": "https://www.properhotel.com/?p=73479",
   "source": "https://www.properhotel.com/?p=73479",
   "art": "terrace/gold",
+  "cover": "https://www.properhotel.com/?p=73479",
+  "lat": 34.03931,
+  "lon": -118.25888,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2156,6 +2516,10 @@
   "url": "https://www.ticketfairy.com/events-in-los-angeles/somewhere-special-los-angeles",
   "source": "https://www.ticketfairy.com/events-in-los-angeles/somewhere-special-los-angeles",
   "art": "pool/violet",
+  "cover": "https://www.ticketfairy.com/events-in-los-angeles/somewhere-special-los-angeles",
+  "lat": 34.04187,
+  "lon": -118.25701,
+  "approx": false,
   "checked": "2026-12-24"
  },
  {
@@ -2178,6 +2542,10 @@
   "url": "https://ra.co/events/2558533",
   "source": "https://ra.co/events/2558533",
   "art": "pool/rose",
+  "cover": "https://ra.co/events/2558533",
+  "lat": 34.10096,
+  "lon": -118.32593,
+  "approx": false,
   "checked": "2026-12-24"
  }
 ]

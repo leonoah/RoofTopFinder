@@ -18,7 +18,9 @@ export async function liveParties(cityEn: string, date: string): Promise<{ statu
         id: `tm-${e.id}`, city: "", title: String(e.name), venue: v?.name ?? "", area: v?.address?.line1 ?? "", floor: null, kind: "live", date,
         days: null, months: null, until: null, start: e.dates?.start?.localTime?.slice(0, 5) ?? null, end: null,
         price: pr?.min ? `מ-${pr.min} ${pr.currency}` : null, genre: e.classifications?.[0]?.genre?.name ?? "", note: "",
-        url: e.url, source: e.url, art: `live-${i % 6}`, checked: "",
+        url: e.url, source: e.url, art: `live-${i % 6}`, checked: "", cover: null,
+        image: (e.images ?? []).filter((m: any) => m.ratio === "16_9" && /^https:/.test(m.url)).sort((a: any, b: any) => Math.abs(a.width - 1024) - Math.abs(b.width - 1024))[0]?.url ?? null,
+        lat: Number(v?.location?.latitude) || null, lon: Number(v?.location?.longitude) || null, approx: false,
       };
     });
     return { status: "ok", items };

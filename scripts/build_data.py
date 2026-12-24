@@ -5,21 +5,21 @@ BN=G+'rooftop-news/rooftop-bar-bangkok-new-years-eve.html'; BP=G+'rooftop-news/p
 DN=G+'dubai/rooftop-new-years-eve-dubai'; TA=G+'rooftop-bars-in-tel-aviv'; LN=G+'los-angeles/rooftop-new-years-eve-los-angeles'
 NYE='2026-12-31'; ALL=[0,1,2,3,4,5,6]; o=[]
 # days: 0=Sunday ... 6=Saturday
-def p(id,city,title,venue,area,url,art,genre,floor=None,date=None,days=None,months=None,until=None,start=None,end=None,price=None,note='',source=None):
+def p(id,city,title,venue,area,url,art,genre,floor=None,date=None,days=None,months=None,until=None,start=None,end=None,price=None,note='',source=None,cover=None):
     kind='event' if date else 'weekly' if days else 'venue'
-    o.append(dict(id=id,city=city,title=title,venue=venue,area=area,floor=floor,kind=kind,date=date,days=days,months=months,until=until,start=start,end=end,price=price,genre=genre,note=note,url=url,source=source or url,art=art))
+    o.append(dict(id=id,city=city,title=title,venue=venue,area=area,floor=floor,kind=kind,date=date,days=days,months=months,until=until,start=start,end=end,price=price,genre=genre,note=note,url=url,source=source or url,art=art,cover=cover))
 c='tel-aviv'
 p('tlv-silvester',c,'SILVESTER ROOFTOP 30+','מגדל התיכון','הארבעה 19','https://airdrop.co.il/silvester-rooftop','fireworks/coral','מיינסטרים',date=NYE,start='23:00',end='04:00',price='מ-₪109',note='מסיבת סילבסטר לקהל בוגר בהפקת Waves, על גג המגדל.')
-p('tlv-haiku',c,'Haiku Skybar','Haiku Skybar','מרכז העיר',TA,'terrace/rose','לאונג׳',floor=18,note='סקיי-בר בהשראה יפנית עם נוף פנורמי וקהל גדול.')
+p('tlv-haiku',c,'Haiku Skybar','Haiku Skybar','בן יהודה 1',TA+'/haiku-skybar','terrace/rose','לאונג׳',floor=18,note='סקיי-בר בהשראה יפנית עם נוף פנורמי וקהל גדול.')
 p('tlv-mondo',c,'Mondo 2000','Mondo 2000','שוק לוינסקי',TA+'/mondo-2000','disco/petrol','קלאב',floor=5,note='מסעדה-מועדון וגג עם נוף של 360 מעלות על דרום העיר.')
 p('tlv-poli',c,'Poli House Rooftop','Poli House','מרכז העיר','https://www.timeout.com/israel/bars/poli-house-hotel-bar','pool/blue','האוס, סול',note='בר בריכה על הגג, עם דיג׳יים מקומיים.')
-p('tlv-paseo',c,'Paseo Rooftop','Paseo','תל אביב',TA,'sunset/coral','הופעות, DJ',note='משקאות בשקיעה וערבים עם הופעות ודיג׳יים.')
+p('tlv-paseo',c,'Paseo Rooftop','Paseo','הטיילת 6, ראשון לציון',TA+'/paseo-rooftop','sunset/coral','הופעות, DJ',note='משקאות בשקיעה וערבים עם הופעות ודיג׳יים.')
 p('tlv-prince',c,'The Prince','The Prince','תל אביב','https://www.timeout.com/israel/nightlife/best-rooftop-bars-in-tel-aviv-and-jerusalem','leaves/jungle','DJ רזידנט',note='לאונג׳ עם דיג׳יי רזידנט ומרפסת גג מרווחת.')
 c='bangkok'
 p('bkk-tichuca-nye',c,'Tichuca: 6 Years of Rooftop Parties','Tichuca','T-One, Sukhumvit 40','https://www.timeout.com/bangkok/things-to-do/celebrate-six-years-of-rooftop-parties-on-the-46th-floor-of-t-one','jungle/jungle','טרופיקל האוס',floor=46,date=NYE,start='17:00',end='02:00',price='מ-฿4,500',note='מסיבת יום הולדת שש וספירה לאחור, עם שתייה חופשית לפי הכרטיס.')
 p('bkk-abar',c,'Land of Dreams Countdown','ABar Rooftop','Marriott Marquis Queen’s Park','https://megatix.in.th/events/land-of-dreams-countdown-party-2027-abar-rooftop','fireworks/violet','DJ סטים',date=NYE,start='21:00',end='02:00',price='฿8,000',note='שתייה חופשית, מופעי ריקוד וזיקוקים.',source=BN)
 p('bkk-pastel-nye',c,'Gatsby Countdown','Pastel Rooftop Bar','Sukhumvit 11','https://pastelbangkok.com','fireworks/gold','DJ ונגנים חיים',floor=22,date=NYE,start='22:00',price='฿3,500',note='כרטיס ספירה לאחור. יש גם חבילות ארוחה מ-17:00.',source=BN)
-p('bkk-yao',c,'Runway to Midnight','YAO Rooftop Bar','בנגקוק',BN,'laser/rose','DJ, סקסופון',date=NYE,start='20:00',end='02:00',price='מ-฿12,000',note='גיל 20 ומעלה. שתייה חופשית וזיקוקים.')
+p('bkk-yao',c,'Runway to Midnight','YAO Rooftop Bar','Marriott The Surawongse',BN,'laser/rose','DJ, סקסופון',date=NYE,start='20:00',end='02:00',price='מ-฿12,000',note='גיל 20 ומעלה. שתייה חופשית וזיקוקים.')
 p('bkk-alfresco',c,'NYE at Alfresco 64','Alfresco 64','State Tower, Bang Rak','https://megatix.in.th/events/2026-new-years-eve-at-alfresco64','fireworks/petrol','DJ',floor=64,date=NYE,start='17:00',price='מ-฿13,800++',note='דיג׳יים וזיקוקים מהשורה הראשונה.',source=BN)
 p('bkk-sato',c,'Rooftop Countdown','Sato San','Moxy Ratchaprasong',BN,'disco/coral','DJ, ג׳אז',date=NYE,start='19:00',price='מ-฿9,500++',note='דיג׳יים, רקדנים ועמדות אוכל.')
 p('bkk-seen',c,'The Celestial Empire','SEEN','Avani+ Riverside',BN,'fireworks/blue','DJ בינלאומי',date=NYE,start='19:00',end='00:30',price='מ-฿22,900++',note='ארוחה, שתייה חופשית וזיקוקים מעל הנהר.')
@@ -33,8 +33,8 @@ p('bkk-baryard',c,'Bar.Yard','Bar.Yard','Kimpton Maa-Lai',BP,'terrace/jungle','�
 c='new-york'
 p('nyc-230-nye',c,'New Year’s Eve 2027 at 230 Fifth','230 Fifth Rooftop','1150 Broadway, Manhattan','https://app.discotech.me/events/38195802-new-years-eve-2027-at-230-fifth-rooftop','fireworks/petrol','DJ',date=NYE,start='20:00',note='ריקודים, כיבוד והרמת כוסית מול האמפייר סטייט.')
 p('nyc-empire',c,'NYE at The Empire Rooftop','Empire Hotel Rooftop','Lincoln Center','https://www.empirehotelnyc.com/calendar-of-events/new-years-eve-empire-rooftop','fireworks/gold','מסיבה',date=NYE,start='21:00',end='01:00',note='מסיבת סילבסטר על גג מלון Empire. מספר המקומות מוגבל.')
-p('nyc-unlisted',c,'NYE 2027 @ Unlisted Rooftop','Unlisted Rooftop','New York','https://feverup.com/m/842790','fireworks/rose','מסיבה',date=NYE,note='ספירה לאחור מול קו הרקיע. השעות מופיעות בעמוד הכרטיסים.')
-p('nyc-sandbar',c,'Ring in 2027 at Sandbar','Sandbar Rooftop','New York','https://www.exploretock.com/sandbarrooftop/event/584886/ring-in-2027-at-sandbar-rooftops-new-years-eve-party-heated-nyc-rooftop','disco/blue','מסיבה',date=NYE,note='גג מחומם, מתחם Flurry Lounge וריקודים תחת הכוכבים.')
+p('nyc-unlisted',c,'NYE 2027 @ Unlisted Rooftop','Unlisted Rooftop','225 Bowery','https://feverup.com/m/842790','fireworks/rose','מסיבה',date=NYE,start='21:00',end='02:00',note='ספירה לאחור מול קו הרקיע. הכניסה מ-225 Bowery.')
+p('nyc-sandbar',c,'Ring in 2027 at Sandbar','Sandbar Rooftop','152 W 26th St','https://www.exploretock.com/sandbarrooftop/event/584886/ring-in-2027-at-sandbar-rooftops-new-years-eve-party-heated-nyc-rooftop','disco/blue','מסיבה',date=NYE,note='גג מחומם, מתחם Flurry Lounge וריקודים תחת הכוכבים.')
 p('nyc-soluna',c,'SOLUNA Day Party','230 Fifth Rooftop','1150 Broadway, Manhattan','https://app.discotech.me/events/38277991-soluna-day-party-at-230-fifth-rooftop','sunset/coral','DJ חי',days=[0],start='15:00',end='22:00',note='כל יום ראשון, בכל מזג אוויר.')
 p('nyc-afterwork',c,'Afterwork Fridays & Late Night','230 Fifth Rooftop','1150 Broadway, Manhattan','https://app.discotech.me/events/38276054','dj/petrol','DJ',days=[5],note='מתחיל כאפטר-וורק ונמשך ללילה.')
 p('nyc-public',c,'The Roof at PUBLIC','PUBLIC Hotel','215 Chrystie St','https://www.publichotels.com/newyork/eat-and-drink/the-roof','laser/violet','DJ מקומי ובינלאומי',days=[4,5,6],note='דיג׳יים מחמישי עד שבת, בלאונג׳ ובמרפסת.',source=NP)
@@ -113,6 +113,27 @@ p('lax-sunset',c,'Sunset Sessions','Golden Hour DTLA','1254 S Figueroa St','http
 p('lax-proper',c,'Proper Sound Sessions','Cara Cara','Downtown LA Proper Hotel','https://www.properhotel.com/?p=73479','terrace/gold','DJ סטים',floor=15,days=[4],start='16:00',end='20:00',note='סטים שבועיים בשקיעה, עם קוקטיילים.')
 p('lax-special',c,'Somewhere Special','Somewhere Special','929 S Broadway','https://www.ticketfairy.com/events-in-los-angeles/somewhere-special-los-angeles','pool/violet','פרוגרסיב, האוס',note='הגג של Ace Hotel לשעבר, עם מסיבות יום.')
 p('lax-wet',c,'WET Deck','W Hollywood','6250 Hollywood Blvd','https://ra.co/events/2558533','pool/rose','מסיבות נושא',floor=12,note='בריכת גג בקומה 12, עם אירועי עונה.')
+# Page whose preview picture belongs to this venue, for rows that link to a shared guide.
+RB=G+'rooftop-bars-in-'
+COVER={'tlv-prince':RB+'tel-aviv/the-prince','bkk-yao':RB+'bangkok/yao-rooftop-bar','bkk-sato':RB+'bangkok/sato-san-rooftop-bar','bkk-seen':RB+'bangkok/seen-restaurant-and-bar','bkk-baryard':RB+'bangkok/bar-yard',
+ 'dxb-sobe':RB+'dubai/sobe','dxb-nisi':RB+'dubai/paros','bcn-roof-nye':RB+'barcelona/the-roof-at-barcelona-edition','lax-harriet-nye':RB+'los-angeles/harriets-rooftop','lax-lumma':RB+'los-angeles/white-rabbit-sky-lounge',
+ 'par-perchoir':RB+'paris/le-perchoir-menilmontant','par-too':RB+'paris/too-tactac'}
+SHARED={BN,BP,NP,DN,TA,LN,BNYE,PJ,G+'rooftop-news/party-rooftops-in-dubai',G+'rooftop-news/party-rooftops-in-berlin'}
+for x in o: x['cover']=x['cover'] or COVER.get(x['id']) or (None if x['url'] in SHARED else x['url'])
+# Coordinates (c) OpenStreetMap contributors, ODbL. Third value True = approximate.
+GEO={('tel-aviv','מגדל התיכון'):(32.07046,34.78685),('tel-aviv','Haiku Skybar'):(32.07373,34.7665,True),('tel-aviv','Mondo 2000'):(32.05971,34.77257,True),('tel-aviv','Poli House'):(32.06923,34.77036),('tel-aviv','Paseo'):(31.99874,34.73295),('tel-aviv','The Prince'):(32.0673,34.7701),
+('bangkok','Tichuca'):(13.72223,100.58053),('bangkok','ABar Rooftop'):(13.73026,100.56571),('bangkok','Pastel Rooftop Bar'):(13.74265,100.55685),('bangkok','YAO Rooftop Bar'):(13.72769,100.52217),('bangkok','Alfresco 64'):(13.72129,100.51687),('bangkok','Sato San'):(13.74145,100.54113,True),('bangkok','SEEN'):(13.70502,100.49137),('bangkok','SIN Rooftop Bar'):(13.70502,100.49137),('bangkok','Above Eleven'):(13.74562,100.5566),('bangkok','Tulum Skybar'):(13.74015,100.58956,True),('bangkok','ÆTHER'):(13.72832,100.53781),('bangkok','Bar.Yard'):(13.73766,100.54352),
+('new-york','230 Fifth Rooftop'):(40.74394,-73.98813),('new-york','Empire Hotel Rooftop'):(40.77134,-73.9826),('new-york','Unlisted Rooftop'):(40.72191,-73.99292),('new-york','Sandbar Rooftop'):(40.74563,-73.99375),('new-york','PUBLIC Hotel'):(40.72307,-73.99201),('new-york','Harriet’s Rooftop'):(40.70226,-73.99555),('new-york','Magic Hour'):(40.75223,-73.98926),('new-york','Arlo Rooftop'):(40.72162,-73.95883),('new-york','The Crown'):(40.71595,-73.99674),('new-york','Elsewhere'):(40.70948,-73.92324),('new-york','Somewhere Nowhere NYC'):(40.74431,-73.99274),('new-york','JIMMY'):(40.72244,-74.00482),
+('london','The Broadcaster'):(51.50987,-0.22478),('london','CÉ LA VI London'):(51.5164,-0.17489),('london','The Lookout'):(51.51381,-0.08357),('london','London Bridge Rooftop'):(51.50611,-0.08695),('london','1 Leicester Square Rooftop'):(51.51081,-0.13092),('london','Jin Bo Law'):(51.51419,-0.07595),('london','14 Stories'):(51.51226,-0.08082),('london','Coq d’Argent'):(51.51335,-0.09085),('london','Florattica'):(51.51293,-0.07529),('london','12th Knot'):(51.50797,-0.10684),('london','Madison'):(51.51386,-0.09505),
+('dubai','The Penthouse'):(25.10411,55.14847),('dubai','Monkey Bar'):(25.21948,55.28398),('dubai','Mercury Rooftop'):(25.20217,55.23969),('dubai','AURA Skypool'):(25.11387,55.13997),('dubai','SoBe'):(25.10747,55.11127),('dubai','Above Eleven Dubai'):(25.1066,55.14565),('dubai','CÉ LA VI Dubai'):(25.20121,55.27027),('dubai','Paros'):(25.08039,55.15418),
+('miami','Rosa Sky'):(25.76683,-80.196),('miami','Astra'):(25.79722,-80.19873),('miami','MILA'):(25.79014,-80.13667),('miami','Clevelander'):(25.78065,-80.13104),
+('barcelona','The Barcelona EDITION'):(41.38601,2.17784),('barcelona','Hotel Negresco Princess'):(41.39056,2.17262),('barcelona','Nobu Hotel'):(41.37966,2.14253),('barcelona','Condes de Barcelona'):(41.39348,2.16245),
+('berlin','Weekend Club'):(52.52308,13.41658),('berlin','Klunkerkranich'):(52.48196,13.43277),('berlin','Deck 5'):(52.54947,13.41603),
+('paris','Le Perchoir'):(48.86542,2.38197),('paris','Mama Shelter'):(48.88572,2.24941),('paris','TOO Hotel'):(48.82532,2.38249),('paris','Musée Guimet'):(48.86538,2.29359),
+('singapore','CÉ LA VI Club Lounge'):(1.2837,103.86072),('singapore','CÉ LA VI Sky Bar'):(1.2837,103.86072),('istanbul','360 Istanbul'):(41.03269,28.97685),('istanbul','Vue Rooftop'):(40.97499,28.8567),
+('los-angeles','Harriet’s Rooftop'):(34.09412,-118.37563),('los-angeles','White Rabbit Sky Lounge'):(34.09438,-118.37437),('los-angeles','Golden Hour DTLA'):(34.04118,-118.2674),('los-angeles','Cara Cara'):(34.03931,-118.25888),('los-angeles','Somewhere Special'):(34.04187,-118.25701),('los-angeles','W Hollywood'):(34.10096,-118.32593)}
+for x in o:
+    g=GEO[(x['city'],x['venue'])]; x['lat'],x['lon'],x['approx']=g[0],g[1],len(g)>2
 assert len({x['id'] for x in o})==len(o)
 for x in o: x['checked']='2026-12-24'
 json.dump(o,open(os.path.join(os.path.dirname(__file__),'../data/parties.json'),'w'),ensure_ascii=False,indent=1); print(len(o))

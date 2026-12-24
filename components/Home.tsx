@@ -3,15 +3,15 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { CITIES, findCity } from "@/lib/cities";
 import { addDays, isDate, weekday } from "@/lib/search";
 import { localToday } from "@/lib/format";
-import type { SearchResult } from "@/lib/types";
+import type { Party, SearchResult } from "@/lib/types";
 import CityInput from "./CityInput";
 import Elevator from "./Elevator";
 import Results from "./Results";
-import Skyline from "./Skyline";
+import Cover from "./Cover";
 
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-export default function Home({ perCity }: { perCity: Record<string, { total: number; nye: number; art: string }> }) {
+export default function Home({ perCity }: { perCity: Record<string, { total: number; nye: number; lead: Party }> }) {
   const [city, setCity] = useState(""); const [date, setDate] = useState(""); const [today, setToday] = useState("");
   const [data, setData] = useState<SearchResult | null>(null); const [error, setError] = useState(""); const [noCity, setNoCity] = useState(false);
   const [busy, setBusy] = useState(false); const [lift, setLift] = useState<"closed" | "open" | null>(null); const [top, setTop] = useState(20);
@@ -50,11 +50,9 @@ export default function Home({ perCity }: { perCity: Record<string, { total: num
     load(); addEventListener("popstate", load); return () => removeEventListener("popstate", load);
   }, [search]);
 
-  const pickCity = useCallback((id: string) => { setCity(CITIES.find((c) => c.id === id)!.he); setNoCity(false); }, []);
   const go = (id: string, d = date) => { const c = CITIES.find((x) => x.id === id)!; setCity(c.he); setDate(d); search(c.en, d); };
-  const active = findCity(city)?.id ?? null;
   const friday = today ? addDays(today, (5 - weekday(today) + 7) % 7) : "";
-  const year = today ? (today.slice(5) === "01-01" ? today.slice(0, 4) : today.slice(0, 4)) : "";
+  const year = today.slice(0, 4);
   const quick = today ? [["הערב", today], ["שישי הקרוב", friday], ["סילבסטר", `${year}-12-31`]].filter(([, d], i, a) => a.findIndex((x) => x[1] === d) === i) : [];
   const nye = CITIES.filter((c) => perCity[c.id]?.nye), showNye = today !== "" && today <= "2026-12-31";
 
@@ -62,7 +60,7 @@ export default function Home({ perCity }: { perCity: Record<string, { total: num
     <>
       <Elevator phase={lift} top={top} label={findCity(city)?.he ?? city} />
       <div className="hero">
-        <div className="sun" /><div className="beam b1" /><div className="beam b2" />
+        <picture><source media="(max-width: 640px)" srcSet="/hero-mobile.webp" /><img src="/hero.webp" alt="" width={2048} height={1152} fetchPriority="high" /></picture>
         <header className="bar"><a href="/" className="logo"><i />עד הגג</a></header>
         <main className="lead">
           <h1>הלילה עולים לגג</h1>
@@ -77,7 +75,6 @@ export default function Home({ perCity }: { perCity: Record<string, { total: num
           </div>
           <p className="err" id="city-err" role="alert">{noCity ? "איפה חוגגים? כתבו שם של עיר." : error}</p>
         </main>
-        <Skyline active={active} onPick={pickCity} />
       </div>
 
       <div ref={out} className="out" aria-busy={busy}>
@@ -95,7 +92,7 @@ export default function Home({ perCity }: { perCity: Record<string, { total: num
             <ul>
               {CITIES.map((c) => (
                 <li key={c.id}><button type="button" onClick={() => go(c.id)}>
-                  <img src={`/art/${perCity[c.id].art}.webp`} alt="" width={720} height={900} loading="lazy" />
+                  <Cover p={perCity[c.id].lead} />
                   <span><b>{c.he}</b><small>{perCity[c.id].total} מסיבות וגגות</small></span>
                 </button></li>
               ))}
@@ -105,7 +102,7 @@ export default function Home({ perCity }: { perCity: Record<string, { total: num
       </div>
       <footer>
         <p>הפרטים נבדקו מול מקורות ציבוריים ב-24 בדצמבר 2026. שעות, מחירים וזמינות משתנים, אז כדאי לוודא בקישור לפני שיוצאים.</p>
-        <p>התמונות הן איורים מקוריים ולא צילומים של המקומות.</p>
+        <p>תמונות המסיבות נטענות מעמוד המסיבה או המקום ושייכות לבעליהן. כשאין תמונה כזו מוצג איור מקורי. תמונת הרקע נוצרה ב-AI. המיקומים במפה: OpenStreetMap.</p>
       </footer>
     </>
   );

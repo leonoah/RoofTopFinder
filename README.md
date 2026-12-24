@@ -29,7 +29,12 @@ npm run art    # מצייר את הפוסטרים
 npm test
 ```
 
-להוספת מסיבה: מוסיפים שורה ב-`scripts/build_data.py` ומריצים את הפקודות. עיר חדשה מוסיפים גם ב-`lib/cities.ts` וגם ב-`scripts/art/landmarks.py`.
+להוספת מסיבה: מוסיפים שורה ב-`scripts/build_data.py` ומריצים את הפקודות. לכל מקום חדש מוסיפים מיקום ב-`GEO`. עיר חדשה מוסיפים גם ב-`lib/cities.ts`, ב-`app/page.tsx` וב-`scripts/art/landmarks.py`.
+
+## תמונות ומפה
+- תמונת המסיבה נטענת מעמוד המסיבה או המקום (תמונת התצוגה המקדימה שלו). היא לא נשמרת בפרויקט. כשאין תמונה מוצג איור.
+- המפה: MapLibre עם אריחים של OpenFreeMap, בלי מפתח. המיקומים מ-OpenStreetMap ומוגדרים ב-`GEO` שבתוך `scripts/build_data.py`.
+- תמונת הרקע (`public/hero.webp`) נוצרה ב-AI.
 
 ## פקודות נוספות
 `npm run build`, `npm start`, `npm run typecheck`

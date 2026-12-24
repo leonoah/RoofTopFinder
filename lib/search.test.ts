@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { partiesOn, isDate, addDays } from "./search.ts";
+import { findImage } from "./cover.ts";
 import { CITIES, findCity } from "./cities.ts";
 import type { Party } from "./types.ts";
 const all: Party[] = JSON.parse(readFileSync(new URL("../data/parties.json", import.meta.url), "utf8"));
@@ -26,6 +27,13 @@ test("a dated event replaces the regular night at the same venue", () => {
   assert.ok(r.onDate.some((p) => p.id === "bkk-tichuca-nye"));
   assert.ok(![...r.onDate, ...r.venues].some((p) => p.id === "bkk-tichuca" || p.id === "bkk-pastel"));
 });
+test("the preview picture is read from page metadata", () => {
+  const u = "https://a.example/x/y";
+  assert.equal(findImage('<meta content="/p.jpg?a=1&amp;b=2" property="og:image">', u), "https://a.example/p.jpg?a=1&b=2");
+  assert.equal(findImage("<meta name='twitter:image' content='http://b.example/q.png'>", u), "https://b.example/q.png");
+  assert.equal(findImage('<meta property="og:image" content="javascript:alert(1)">', u), null);
+  assert.equal(findImage("<p>none</p>", u), null);
+});
 test("dates are validated", () => {
   assert.ok(isDate("2028-02-29")); assert.ok(!isDate("2027-02-29")); assert.ok(!isDate("x"));
   assert.equal(addDays("2026-12-31", 1), "2027-01-01");
@@ -33,6 +41,7 @@ test("dates are validated", () => {
 test("catalogue rows are complete", () => {
   for (const p of all) {
     assert.ok(CITIES.some((c) => c.id === p.city), p.id);
+    assert.ok(Number.isFinite(p.lat) && Number.isFinite(p.lon), p.id);
     assert.match(p.url, /^https:\/\//); assert.match(p.source, /^https:\/\//);
     assert.ok(readFileSync(new URL(`../public/art/${p.id}.webp`, import.meta.url)).length > 1000);
   }

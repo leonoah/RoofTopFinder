@@ -1,7 +1,8 @@
 import type { Party } from "@/lib/types";
+import Cover from "./Cover";
 import { DAYS } from "@/lib/format";
 
-function when(p: Party) {
+export function when(p: Party) {
   if (!p.start) return p.kind === "venue" ? null : "השעה בקישור";
   return p.end ? <bdi dir="ltr">{p.start}–{p.end}</bdi> : <>מ-<bdi>{p.start}</bdi></>;
 }
@@ -12,11 +13,11 @@ function status(p: Party) {
   return "לבדוק מה קורה הערב";
 }
 export default function PartyCard({ p, i }: { p: Party; i: number }) {
-  const art = p.kind === "live" ? p.art : p.id, t = when(p);
+  const t = when(p);
   return (
     <li className={"card " + p.kind} style={{ "--i": Math.min(i, 9) } as React.CSSProperties}>
       <div className="thumb">
-        <img src={`/art/${art}.webp`} alt="" width={720} height={900} loading={i < 4 ? "eager" : "lazy"} decoding="async" />
+        <Cover p={p} eager={i < 4} />
         {p.floor && <p className="floor"><span>קומה</span><b>{p.floor}</b></p>}
       </div>
       <div className="body">

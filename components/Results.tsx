@@ -1,4 +1,5 @@
 "use client";
+import dynamic from "next/dynamic";
 import { useState } from "react";
 import { byHeight, byTime } from "@/lib/search";
 import { DAYS, longDate, shortDate } from "@/lib/format";
@@ -6,10 +7,13 @@ import { weekday } from "@/lib/search";
 import type { SearchResult } from "@/lib/types";
 import PartyCard from "./PartyCard";
 
+const PartyMap = dynamic(() => import("./PartyMap"), { ssr: false, loading: () => <div className="map" aria-busy="true" /> });
+
 const g = (q: string) => `https://www.google.com/search?q=${encodeURIComponent(q)}`;
 
 export default function Results({ data, today, onDate }: { data: SearchResult; today: string; onDate: (d: string) => void }) {
   const [sort, setSort] = useState<"time" | "height">("time");
+  const [view, setView] = useState<"list" | "map">("list");
   const { city, date, onDate: on, venues } = data;
   const list = [...on].sort(sort === "time" ? byTime : byHeight);
   const q = `rooftop party ${city.en} ${date}`;
@@ -32,15 +36,23 @@ export default function Results({ data, today, onDate }: { data: SearchResult; t
       {data.holiday && on.some((p) => p.kind === "weekly") && <p className="notice">בתאריכי חג ליינים קבועים משתנים לפעמים. כדאי לוודא בקישור לפני שיוצאים.</p>}
       {data.live === "error" && <p className="notice">החיפוש החי ב-Ticketmaster לא ענה, אז מוצגות רק המסיבות מהקטלוג. אפשר לנסות שוב בעוד רגע.</p>}
 
-      {list.length > 1 && (
+      {on.length + venues.length > 0 && (
+        <div className="views" role="group" aria-label="תצוגה">
+          <button type="button" aria-pressed={view === "list"} onClick={() => setView("list")}>רשימה</button>
+          <button type="button" aria-pressed={view === "map"} onClick={() => setView("map")}>מפה</button>
+        </div>
+      )}
+      {view === "map" && on.length + venues.length > 0 && <PartyMap onDate={on} venues={venues} />}
+
+      {view === "list" && list.length > 1 && (
         <div className="sort" role="group" aria-label="מיון">
           <button type="button" aria-pressed={sort === "time"} onClick={() => setSort("time")}>לפי שעה</button>
           <button type="button" aria-pressed={sort === "height"} onClick={() => setSort("height")}>מהקומה הגבוהה</button>
         </div>
       )}
-      {list.length > 0 && <ul className="grid" key={sort + date + city.he}>{list.map((p, i) => <PartyCard key={p.id} p={p} i={i} />)}</ul>}
+      {view === "list" && list.length > 0 && <ul className="grid" key={sort + date + city.he}>{list.map((p, i) => <PartyCard key={p.id} p={p} i={i} />)}</ul>}
 
-      {venues.length > 0 && (<>
+      {view === "list" && venues.length > 0 && (<>
         <h3 className="sub">גגות שכדאי לבדוק</h3>
         <p className="sub-p">מקומות עם מסיבות קבועות, בלי אירוע מאומת לתאריך הזה.</p>
         <ul className="grid" key={"v" + date + city.he}>{venues.map((p, i) => <PartyCard key={p.id} p={p} i={i} />)}</ul>

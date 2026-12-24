@@ -5,6 +5,9 @@ export interface Party {
   date: string | null; days: number[] | null; months: number[] | null; until: string | null;
   start: string | null; end: string | null; price: string | null;
   genre: string; note: string; url: string; source: string; art: string; checked: string;
+  /** Page whose preview picture is shown. null = no page of its own, use the illustration. */
+  cover: string | null; image?: string | null;
+  lat: number | null; lon: number | null; approx: boolean;
 }
 export interface City { id: string; he: string; en: string; aliases: string[] }
 export interface SearchResult {
