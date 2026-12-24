@@ -36,6 +36,6 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
     if (!job) { job = lookUp(page).finally(() => running.delete(page)); running.set(page, job); }
     hit = { at: Date.now(), image: await job }; cache.set(page, hit);
   }
-  if (!hit.image) return new NextResponse(null, { status: 404, headers: { "cache-control": "public, max-age=600" } });
+  if (!hit.image) return new NextResponse(null, { status: 404, headers: { "cache-control": "no-store" } });
   return NextResponse.redirect(hit.image, { status: 302, headers: { "cache-control": `public, max-age=${DAY}` } });
 }

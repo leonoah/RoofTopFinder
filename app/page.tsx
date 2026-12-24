@@ -4,7 +4,7 @@ import type { Party } from "@/lib/types";
 
 const ALL = raw as Party[];
 /** The party whose picture represents each city on the landing page. */
-const LEAD: Record<string, string> = { "tel-aviv": "tlv-haiku", bangkok: "bkk-tichuca", "new-york": "nyc-230-nye", london: "ldn-madison", dubai: "dxb-aura", miami: "mia-rosa", barcelona: "bcn-roof-nye", berlin: "ber-klunker", paris: "par-perchoir", singapore: "sin-elevate", istanbul: "ist-360", "los-angeles": "lax-harriet-nye" };
+const LEAD: Record<string, string> = { "tel-aviv": "tlv-haiku", bangkok: "bkk-tichuca", "new-york": "nyc-harriet", london: "ldn-madison", dubai: "dxb-penthouse", miami: "mia-rosa", barcelona: "bcn-roof-nye", berlin: "ber-klunker", paris: "par-perchoir", singapore: "sin-skybar", istanbul: "ist-360", "los-angeles": "lax-harriet-nye" };
 export default function Page() {
   const perCity: Record<string, { total: number; nye: number; lead: Party }> = {};
   for (const p of ALL) {

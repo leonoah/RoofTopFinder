@@ -121,9 +121,11 @@ COVER={'tlv-prince':RB+'tel-aviv/the-prince','bkk-yao':RB+'bangkok/yao-rooftop-b
  'nyc-harriet':RB+'new-york/harriets-rooftop','nyc-soltogether':RB+'new-york/harriets-rooftop','nyc-lyra':RB+'new-york/magic-hour-rooftop-bar-and-lounge','nyc-somewhere':RB+'new-york/somewhere-nowhere-nyc','nyc-mercer':RB+'new-york/the-crown-nyc','nyc-sandbar':RB+'new-york/sandbar-rooftop',
  'bkk-tulum':RB+'bangkok/tulum-skybar','dxb-skyline':RB+'dubai/the-penthouse','dxb-penthouse':RB+'dubai/the-penthouse','dxb-monkey':RB+'dubai/monkey-bar-dubai','dxb-monkey-nye':RB+'dubai/monkey-bar-dubai',
  'mia-rosa':RB+'miami/rosa-sky-rooftop','mia-ladies':RB+'miami/rosa-sky-rooftop','mia-astra':RB+'miami/astra','ist-360':RB+'istanbul/360','ber-nye':RB+'berlin/house-of-weekend','ber-move':RB+'berlin/house-of-weekend',
- 'bcn-alaire':RB+'barcelona/alaire-rooftop-bar','bcn-disco':RB+'barcelona/la-terrazza-at-hotel-negresco-princess','lax-wet':RB+'los-angeles/wet-deck-at-w-hotel'}
+ 'bcn-alaire':RB+'barcelona/alaire-rooftop-bar','bcn-disco':RB+'barcelona/la-terrazza-at-hotel-negresco-princess','sin-skybar':RB+'singapore/ce-la-vi-at-marina-bay-sands','sin-liquid':RB+'singapore/ce-la-vi-at-marina-bay-sands','lax-wet':RB+'los-angeles/wet-deck-at-w-hotel'}
 SHARED={BN,BP,NP,DN,TA,LN,BNYE,PJ,G+'rooftop-news/party-rooftops-in-dubai',G+'rooftop-news/party-rooftops-in-berlin'}
-for x in o: x['cover']=x['cover'] or COVER.get(x['id']) or (None if x['url'] in SHARED else x['url'])
+# Links whose picture is a flyer for one past night, which would mislead here.
+FLYER={'mia-clevel'}
+for x in o: x['cover']=None if x['id'] in FLYER else x['cover'] or COVER.get(x['id']) or (None if x['url'] in SHARED else x['url'])
 # Coordinates (c) OpenStreetMap contributors, ODbL. Third value True = approximate.
 GEO={('tel-aviv','מגדל התיכון'):(32.07046,34.78685),('tel-aviv','Haiku Skybar'):(32.07373,34.7665,True),('tel-aviv','Mondo 2000'):(32.05971,34.77257,True),('tel-aviv','Poli House'):(32.06923,34.77036),('tel-aviv','Paseo'):(31.99874,34.73295),('tel-aviv','The Prince'):(32.0673,34.7701),
 ('bangkok','Tichuca'):(13.72223,100.58053),('bangkok','ABar Rooftop'):(13.73026,100.56571),('bangkok','Pastel Rooftop Bar'):(13.74265,100.55685),('bangkok','YAO Rooftop Bar'):(13.72769,100.52217),('bangkok','Alfresco 64'):(13.72129,100.51687),('bangkok','Sato San'):(13.74145,100.54113,True),('bangkok','SEEN'):(13.70502,100.49137),('bangkok','SIN Rooftop Bar'):(13.70502,100.49137),('bangkok','Above Eleven'):(13.74562,100.5566),('bangkok','Tulum Skybar'):(13.74015,100.58956,True),('bangkok','ÆTHER'):(13.72832,100.53781),('bangkok','Bar.Yard'):(13.73766,100.54352),
