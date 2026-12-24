@@ -113,11 +113,15 @@ p('lax-sunset',c,'Sunset Sessions','Golden Hour DTLA','1254 S Figueroa St','http
 p('lax-proper',c,'Proper Sound Sessions','Cara Cara','Downtown LA Proper Hotel','https://www.properhotel.com/?p=73479','terrace/gold','DJ סטים',floor=15,days=[4],start='16:00',end='20:00',note='סטים שבועיים בשקיעה, עם קוקטיילים.')
 p('lax-special',c,'Somewhere Special','Somewhere Special','929 S Broadway','https://www.ticketfairy.com/events-in-los-angeles/somewhere-special-los-angeles','pool/violet','פרוגרסיב, האוס',note='הגג של Ace Hotel לשעבר, עם מסיבות יום.')
 p('lax-wet',c,'WET Deck','W Hollywood','6250 Hollywood Blvd','https://ra.co/events/2558533','pool/rose','מסיבות נושא',floor=12,note='בריכת גג בקומה 12, עם אירועי עונה.')
-# Page whose preview picture belongs to this venue, for rows that link to a shared guide.
+# Page whose preview picture belongs to this venue, for rows whose own link has no usable picture.
 RB=G+'rooftop-bars-in-'
 COVER={'tlv-prince':RB+'tel-aviv/the-prince','bkk-yao':RB+'bangkok/yao-rooftop-bar','bkk-sato':RB+'bangkok/sato-san-rooftop-bar','bkk-seen':RB+'bangkok/seen-restaurant-and-bar','bkk-baryard':RB+'bangkok/bar-yard',
  'dxb-sobe':RB+'dubai/sobe','dxb-nisi':RB+'dubai/paros','bcn-roof-nye':RB+'barcelona/the-roof-at-barcelona-edition','lax-harriet-nye':RB+'los-angeles/harriets-rooftop','lax-lumma':RB+'los-angeles/white-rabbit-sky-lounge',
- 'par-perchoir':RB+'paris/le-perchoir-menilmontant','par-too':RB+'paris/too-tactac'}
+ 'par-perchoir':RB+'paris/le-perchoir-menilmontant','par-too':RB+'paris/too-tactac',
+ 'nyc-harriet':RB+'new-york/harriets-rooftop','nyc-soltogether':RB+'new-york/harriets-rooftop','nyc-lyra':RB+'new-york/magic-hour-rooftop-bar-and-lounge','nyc-somewhere':RB+'new-york/somewhere-nowhere-nyc','nyc-mercer':RB+'new-york/the-crown-nyc','nyc-sandbar':RB+'new-york/sandbar-rooftop',
+ 'bkk-tulum':RB+'bangkok/tulum-skybar','dxb-skyline':RB+'dubai/the-penthouse','dxb-penthouse':RB+'dubai/the-penthouse','dxb-monkey':RB+'dubai/monkey-bar-dubai','dxb-monkey-nye':RB+'dubai/monkey-bar-dubai',
+ 'mia-rosa':RB+'miami/rosa-sky-rooftop','mia-ladies':RB+'miami/rosa-sky-rooftop','mia-astra':RB+'miami/astra','ist-360':RB+'istanbul/360','ber-nye':RB+'berlin/house-of-weekend','ber-move':RB+'berlin/house-of-weekend',
+ 'bcn-alaire':RB+'barcelona/alaire-rooftop-bar','bcn-disco':RB+'barcelona/la-terrazza-at-hotel-negresco-princess','lax-wet':RB+'los-angeles/wet-deck-at-w-hotel'}
 SHARED={BN,BP,NP,DN,TA,LN,BNYE,PJ,G+'rooftop-news/party-rooftops-in-dubai',G+'rooftop-news/party-rooftops-in-berlin'}
 for x in o: x['cover']=x['cover'] or COVER.get(x['id']) or (None if x['url'] in SHARED else x['url'])
 # Coordinates (c) OpenStreetMap contributors, ODbL. Third value True = approximate.
